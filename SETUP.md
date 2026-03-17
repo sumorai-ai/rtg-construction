@@ -1,7 +1,7 @@
-# CLIENT_NAME — Sumorai Build
+# RTG Construction — Sumorai Build
 
 ## Project Details
-Client: CLIENT_NAME
+Client: RTG Construction
 Domain: 
 Tier: 
 Delivery: 

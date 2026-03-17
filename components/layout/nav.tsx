@@ -1,2 +1,2 @@
-// Navigation — replace CLIENT_NAME
-export default function Nav() { return <nav>CLIENT_NAME</nav> }
+// Navigation — replace RTG Construction
+export default function Nav() { return <nav>RTG Construction</nav> }

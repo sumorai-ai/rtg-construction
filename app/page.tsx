@@ -1,5 +1,5 @@
-// CLIENT_NAME — Homepage
-// Replace CLIENT_NAME with actual client business name
+// RTG Construction — Homepage
+// Replace RTG Construction with actual client business name
 export default function Home() {
-  return <main>CLIENT_NAME</main>
+  return <main>RTG Construction</main>
 }
